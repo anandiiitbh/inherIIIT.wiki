@@ -1,2 +1,2 @@
-# [Welcome to the collabuzz wiki!](https://github.com/anandiiitbh/collabuzz)
+# [Welcome to the inherIIIT wiki!](https://github.com/anandiiitbh/inherIIIT)
 ***
